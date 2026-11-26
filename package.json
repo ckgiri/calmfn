@@ -1,6 +1,6 @@
 {
   "name": "calmfn",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Debounce and throttle with cancel(), flush(), pending(), AbortSignal and promise-returning versions. Lodash timing, full TypeScript types, ESM + CommonJS, zero dependencies.",
   "keywords": [
     "debounce",
