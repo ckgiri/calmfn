@@ -17,8 +17,9 @@
     "events"
   ],
   "license": "MIT",
-  "author": "ckgiri",
-  "homepage": "https://github.com/ckgiri/calmfn#readme",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "funding": "https://github.com/ckgiri/calmfn?sponsor=1",
+  "homepage": "https://github.com/ckgiri/calmfn",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ckgiri/calmfn.git"
