@@ -1,0 +1,66 @@
+{
+  "name": "calmfn",
+  "version": "1.0.1",
+  "description": "Debounce and throttle with cancel(), flush(), pending(), AbortSignal and promise-returning versions. Lodash timing, full TypeScript types, ESM + CommonJS, zero dependencies.",
+  "keywords": [
+    "debounce",
+    "throttle",
+    "lodash.debounce",
+    "lodash.throttle",
+    "throttle-debounce",
+    "rate-limit",
+    "debounce-promise",
+    "async",
+    "abortsignal",
+    "typescript",
+    "performance",
+    "events"
+  ],
+  "license": "MIT",
+  "author": "ckgiri",
+  "homepage": "https://github.com/ckgiri/calmfn#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/calmfn.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/calmfn/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
